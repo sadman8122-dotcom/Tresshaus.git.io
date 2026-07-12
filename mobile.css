@@ -1,0 +1,252 @@
+/*
+	Tress Haus — mobile styles
+	Rebuilt by M A Sadman Alif (ID: 25229506)
+	Menu icons are now drawn with pure CSS instead of image sprites.
+*/
+body {
+	min-width: 0;
+}
+#header {
+	padding: 20px 0;
+	position: relative;
+	width: 100%;
+}
+#header a.logo {
+	width: 80%;
+}
+#header a.logo img {
+	width: 100%;
+}
+#mobile-navigation {
+	display: block;
+	position: relative;
+	height: 50px;
+	width: 50px;
+	margin: 20px auto 0;
+	padding: 0;
+	background: var(--plum, #4a1f3d);
+	border-radius: 6px;
+	border: none;
+	appearance: none;
+	-webkit-appearance: none;
+	cursor: pointer;
+}
+#mobile-navigation span,
+#mobile-navigation::before,
+#mobile-navigation::after {
+	content: "";
+	position: absolute;
+	left: 12px;
+	right: 12px;
+	height: 3px;
+	background: var(--cream, #fdf6f0);
+	border-radius: 2px;
+}
+#mobile-navigation::before { top: 16px; }
+#mobile-navigation span { top: 24px; }
+#mobile-navigation::after { top: 32px; }
+#mobile-navigation.open::before { top: 24px; transform: rotate(45deg); }
+#mobile-navigation.open span { opacity: 0; }
+#mobile-navigation.open::after { top: 24px; transform: rotate(-45deg); }
+
+#header ul {
+	border: 1px solid var(--cream, #fdf6f0);
+	display: none;
+	left: 50%;
+	margin-left: -45%;
+	padding: 0;
+	position: absolute;
+	width: 90%;
+	z-index: 1001;
+}
+#header ul.mobile-open {
+	display: block;
+}
+#header ul li {
+	border-top: 1px solid rgba(253,246,240,0.4);
+	display: block;
+	margin: 0;
+	padding: 0;
+	position: relative;
+}
+#header > ul > li:first-child {
+	border: 0;
+}
+#header ul li a {
+	background: rgba(74, 31, 61, 0.92);
+	color: #fdf6f0;
+	display: block;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: normal;
+	height: 49px;
+	line-height: 49px;
+	padding: 0 15px;
+	text-align: left;
+}
+#header ul li a:hover, #header ul li.selected a {
+	background: rgba(200, 87, 122, 0.95);
+	color: #fff;
+}
+#body {
+	width: 100%;
+}
+#body h1 {
+	display: block;
+	font-size: 20px;
+	margin: 0 auto;
+	width: 90%;
+}
+#body h1 span {
+	display: block;
+	padding: 3%;
+	width: 94%;
+}
+#body > div {
+	padding: 0 5%;
+	width: 90%;
+}
+#body > div img {
+	margin: 24px 0 30px;
+	width: 98%
+}
+#body > div .article {
+	padding: 0;
+	width: 100%;
+}
+#body > div .article h2, #body > div .article h4 {
+	font-size: 18px;
+	font-weight: bold;
+}
+#body #featured {
+	overflow: hidden;
+	margin: 0 0 20px
+}
+#body #featured img {
+	min-width: 960px;
+}
+#body #featured div {
+	left: 0;
+	margin: 0;
+	padding: 0 2%;
+	position: absolute;
+	top: 0;
+	text-align: left;
+	width: 96%;
+}
+#body #featured div h2 {
+	font-size: 14px;
+	font-weight: normal;
+	margin: 50px 0 10px;
+	padding: 8px 5px;
+}
+#body #featured div span {
+	display: block;
+	font-size: 14px;
+	margin: 10px 0;
+	padding: 10px;
+}
+#body #featured div a {
+	font-size: 14px;
+	margin: 5px 0 0;
+	padding: 10px;
+}
+#body > ul {
+	overflow: visible;
+	padding: 0 5%;
+	width: 90%;
+}
+#body ul.gallery {
+	padding: 5% 0;
+	overflow: hidden;
+	width: 100%;
+}
+#body > ul li {
+	float: none;
+	margin: 0;
+	width: 100%;
+}
+#body ul.gallery li {
+	float: left;
+	margin: 0 0 5% 5%;
+	width: 42%;
+}
+#body > ul li a img {
+	width: 98%;
+}
+#body > ul li a span {
+	padding: 15px 0;
+}
+#body div ul {
+	margin: 0;
+	padding: 20px 0 0;
+	width: 100%;
+}
+#body div ul li {
+	overflow: visible;
+	padding: 0 0 20px;
+	width: 99%;
+}
+#body div ul li .figure {
+	border: 0;
+	display: block;
+	float: none;
+	margin: 0 0 20px;
+	width: 100%;
+}
+#body div ul li .figure img {
+	width: 100%;
+}
+#body div ul li div {
+	float: none;
+	padding: 0;
+	width: 100%;
+}
+#body div ul li div a.more:hover {
+	height: 14px;
+	line-height: 14px;
+}
+#body form, .contact-info {
+	width: 90%;
+}
+#body form input, #body form textarea {
+	margin: 0 0 20px;
+	padding: 10px;
+	width: 84%;
+}
+#body form #send {
+	padding: 10px;
+}
+#footer {
+	padding: 10px 0 25px;
+}
+#footer div.footer-inner {
+	overflow: visible;
+	width: 100%;
+}
+#footer .credit {
+	float: none;
+	margin: 0;
+	text-align: center;
+}
+#footer div ul {
+	float: none;
+	margin: 10px auto 0;
+	width: 256px;
+}
+#pun-generator {
+	width: 90%;
+}
+#pun-generator input[type="text"] {
+	width: 100%;
+	border-radius: 8px;
+	margin-bottom: 10px;
+}
+#pun-generator button {
+	width: 100%;
+	border-radius: 8px;
+	border-left: 2px solid var(--plum, #4a1f3d);
+}
+.special-ribbon {
+	width: 90%;
+}

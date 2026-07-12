@@ -1,0 +1,592 @@
+/*
+	Tress Haus — Hair & Style Studio
+	Rebuilt by M A Sadman Alif (ID: 25229506)
+	Original layout structure based on the "Mustache Enthusiast" template
+	by freewebsitetemplates.com — see link on the home page.
+	Colors, imagery, copy, and the additions marked "NEW CSS" below are original.
+*/
+@font-face {
+	font-family: 'poller_oneregular';
+	src: url('../fonts/pollerone/pollerone-webfont.eot');
+	src: url('../fonts/pollerone/pollerone-webfont.eot?#iefix') format('embedded-opentype'),
+		 url('../fonts/pollerone/pollerone-webfont.woff') format('woff'),
+		 url('../fonts/pollerone/pollerone-webfont.ttf') format('truetype'),
+		 url('../fonts/pollerone/pollerone-webfont.svg#poller_oneregular') format('svg');
+}
+@font-face {
+	font-family: 'leckerli_oneregular';
+	src: url('../fonts/leckerlione/leckerlione-regular-webfont.eot');
+	src: url('../fonts/leckerlione/leckerlione-regular-webfont.eot?#iefix') format('embedded-opentype'),
+		 url('../fonts/leckerlione/leckerlione-regular-webfont.woff') format('woff'),
+		 url('../fonts/leckerlione/leckerlione-regular-webfont.ttf') format('truetype'),
+		 url('../fonts/leckerlione/leckerlione-regular-webfont.svg#leckerli_oneregular') format('svg');
+}
+
+/* ===== Color theme (changed from the original teal/black) ===== */
+:root {
+	--plum: #4a1f3d;
+	--plum2: #6b2c56;
+	--rose: #c8577a;
+	--blush: #f2c6c2;
+	--gold: #c9a15a;
+	--gold2: #e0c07f;
+	--cream: #fdf6f0;
+}
+
+body {
+	background: var(--cream);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: normal;
+	line-height: 1;
+	margin: 0;
+	min-width: 960px;
+	padding: 0;
+}
+p {
+	color: #3a2233;
+	line-height: 24px;
+	margin: 0;
+	padding: 0;
+}
+p a {
+	color: var(--rose);
+	text-decoration: underline;
+}
+p a:hover {
+	color: var(--plum);
+}
+#header {
+	margin: 0 auto;
+	padding: 44px 0 50px;
+	text-align: center;
+	width: 960px;
+}
+#header a.logo {
+	display: block;
+	margin: 0 auto;
+	padding: 0;
+	width: 340px;
+}
+#header a.logo img {
+	border: 0;
+	display: block;
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	height: auto;
+}
+#header ul {
+	margin: 0;
+	padding: 56px 0 0;
+}
+#header ul li {
+	display: inline;
+	list-style: none;
+	margin: 0;
+	padding: 0 19px;
+}
+#header ul li a {
+	color: var(--plum);
+	display: inline-block;
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 14px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0 0 3px;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+#header ul li a:hover, #header ul li.selected a {
+	color: var(--rose);
+	border-bottom: 2px solid var(--gold);
+}
+#body {
+	margin: 0;
+	padding: 0 0 30px;
+	text-align: center;
+}
+#body h1 {
+	color: var(--cream);
+	display: inline;
+	font-family: poller_oneregular;
+	font-size: 35px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0;
+	text-transform: uppercase;
+}
+#body h1 span {
+	background: var(--plum);
+	display: inline-block;
+	padding: 15px 28px 12px;
+}
+#body > div {
+	margin: 0 auto;
+	padding: 0;
+	width: 960px;
+}
+#body > div img {
+	border: 2px solid var(--plum);
+	margin: 24px 0 0;
+	padding: 0;
+	max-width: 100%;
+	height: auto;
+}
+#body > div .article {
+	margin: 0 auto;
+	padding: 30px 30px 0;
+	width: 560px;
+}
+#body > div .article h2 {
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 25px;
+	font-weight: normal;
+	margin: 0 0 30px;
+	color: var(--plum);
+}
+#body > div .article h3 {
+	color: var(--rose);
+	line-height: 24px;
+	margin: 0;
+	padding: 0;
+}
+#body > div .article h4 {
+	background: var(--plum);
+	color: var(--cream);
+	display: inline-block;
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 25px;
+	font-weight: normal;
+	margin: 0 0 30px;
+	padding: 8px 27px 10px;
+}
+#body > div .article p {
+	margin: 0 0 30px;
+}
+#body div ul {
+	margin: 0;
+	padding: 24px 10px 0;
+	width: 940px;
+}
+#body div ul li {
+	border: 2px solid var(--plum);
+	display: block;
+	list-style: none;
+	margin: 0 0 13px;
+	overflow: hidden;
+	padding: 0;
+}
+#body div ul li .figure {
+	border-right: 2px solid var(--plum);
+	float: left;
+	margin: 0;
+	padding: 0;
+	width: 376px;
+}
+#body div ul li img {
+	border: 0;
+	display: block;
+	margin: 0;
+	padding: 0;
+	opacity: 0.85;
+	transition: 0.5s ease-in-out;
+	width: 100%;
+	height: auto;
+}
+#body div ul li .figure:hover img {
+	opacity: 1;
+	transform: scale(1.02);
+}
+#body div ul li div {
+	float: left;
+	margin: 0;
+	padding: 63px 0 20px;
+	width: 558px;
+}
+#body div ul li div h3 {
+	color: var(--plum);
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 25px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0;
+	text-transform: uppercase;
+}
+#body div ul li div p {
+	padding: 30px 30px 18px;
+}
+#body div ul li div a.more {
+	background: var(--plum);
+	color: var(--cream);
+	display: inline-block;
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 18px;
+	font-weight: normal;
+	margin: 0;
+	padding: 8px 28px;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+#body div ul li div a.more:hover {
+	color: var(--plum);
+	background: var(--cream);
+	border: 2px solid var(--plum);
+}
+#body #featured {
+	margin: 0 0 13px;
+	padding: 0;
+	position: relative;
+	width: 100%;
+}
+#body #featured img {
+	border: 0;
+	display: block;
+	margin: 0;
+	padding: 0;
+	width: 100%;
+}
+#body #featured div {
+	left: 50%;
+	margin-left: -480px;
+	margin-top: -171px;
+	padding: 0 0 0 470px;
+	position: absolute;
+	top: 50%;
+	text-align: left;
+	width: 490px;
+}
+#body #featured div h2 {
+	background: var(--cream);
+	color: var(--plum);
+	display: inline-block;
+	font-family: poller_oneregular;
+	font-size: 20px;
+	font-weight: normal;
+	margin: 0 0 18px;
+	padding: 23px 27px 20px;
+	text-transform: uppercase;
+}
+#body #featured div span {
+	background: var(--plum);
+	color: var(--cream);
+	display: inline-block;
+	font-size: 20px;
+	margin: 7px 0;
+	padding: 12px 27px;
+}
+#body #featured div a {
+	background: var(--rose);
+	color: var(--cream);
+	display: inline-block;
+	font-size: 16px;
+	margin: 15px 0 0;
+	padding: 26px 27px 22px;
+	text-align: center;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+#body #featured div a:hover {
+	background: var(--gold);
+	color: var(--plum);
+}
+#body > ul {
+	margin: 0 auto;
+	overflow: hidden;
+	padding: 24px 0 0;
+	width: 960px;
+}
+#body > ul li {
+	display: block;
+	float: left;
+	margin: 0 10px 20px;
+	padding: 0;
+	width: 300px;
+}
+#body > ul li a {
+	color: var(--plum);
+	display: block;
+	font-family: poller_oneregular;
+	font-size: 20px;
+	font-weight: normal;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+#body > ul li a img {
+	border: 2px solid var(--plum);
+	display: block;
+	margin: 0;
+	padding: 0;
+	opacity: .85;
+	transition: 0.5s ease-in-out;
+	width: 100%;
+	height: auto;
+}
+#body > ul li a:hover img {
+	opacity: 1;
+}
+#body > ul li a span {
+	display: block;
+	margin: 0;
+	padding: 33px 0 0;
+}
+#body ul.gallery {
+	margin: 0 auto;
+	overflow: hidden;
+	padding: 24px 10px 0;
+	width: 940px;
+	text-align: left;
+}
+#body ul.gallery li {
+	display: block;
+	float: left;
+	list-style: none;
+	margin: 0 10px 20px;
+	padding: 0;
+	width: 285px;
+}
+#body ul.gallery li img {
+	border: 2px solid var(--plum);
+	display: block;
+	width: 100%;
+	height: auto;
+	opacity: .85;
+	transition: 0.5s ease-in-out;
+}
+#body ul.gallery li a:hover img {
+	opacity: 1;
+	transform: scale(1.02);
+}
+#body form {
+	margin: 0 auto;
+	padding: 24px 0 0;
+	width: 620px;
+}
+#body form input, #body form textarea {
+	border: 2px solid var(--plum);
+	color: var(--plum);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: normal;
+	margin: 0 0 37px;
+	padding: 20px 10px;
+	text-align: center;
+	text-transform: uppercase;
+	width: 596px;
+	background: var(--cream);
+}
+#body form textarea {
+	height: 175px;
+	overflow: auto;
+	resize: none;
+}
+#body form #send {
+	background: var(--plum);
+	color: var(--cream);
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 15px;
+	font-weight: normal;
+	display: inline-block;
+	padding: 20px 28px;
+	width: auto;
+}
+#body form #send:hover {
+	background: var(--rose);
+	color: var(--cream);
+	cursor: pointer;
+}
+.contact-info {
+	margin: 0 auto 20px;
+	width: 620px;
+	text-align: left;
+	color: var(--plum);
+	font-size: 15px;
+	line-height: 26px;
+}
+.contact-info a {
+	color: var(--rose);
+}
+
+/* ===== Footer ===== */
+#footer {
+	background: var(--plum);
+	margin: 0;
+	padding: 36px 0 42px;
+}
+#footer div.footer-inner {
+	margin: 0 auto;
+	overflow: hidden;
+	padding: 0;
+	width: 960px;
+}
+#footer .credit {
+	color: var(--cream);
+	float: left;
+	line-height: 22px;
+	margin: 0 0 0 10px;
+	padding: 0;
+	text-align: left;
+}
+#footer .credit .site-copy {
+	display: block;
+	color: var(--cream);
+}
+#footer .credit .student-credit {
+	display: block;
+	color: var(--gold2);
+	font-size: 12px;
+	margin-top: 4px;
+}
+#footer div ul {
+	display: block;
+	float: right;
+	margin: 0;
+	overflow: hidden;
+	padding: 0;
+	width: 256px;
+}
+#footer div ul li {
+	display: block;
+	float: left;
+	list-style: none;
+	margin: 0 10px;
+	padding: 0;
+	width: 44px;
+}
+#footer div ul li a {
+	display: block;
+	height: 44px;
+	margin: 0;
+	padding: 0;
+	width: 44px;
+}
+#footer div ul li a img {
+	width: 44px;
+	height: 44px;
+	display: block;
+}
+#footer div ul li a .hover-img { display: none; }
+#footer div ul li a:hover .base-img { display: none; }
+#footer div ul li a:hover .hover-img { display: block; }
+
+/* ===== Template credit link banner (shown on every page, prominent on index) ===== */
+.template-credit {
+	background: var(--gold2);
+	color: var(--plum);
+	text-align: center;
+	padding: 10px 0;
+	font-size: 13px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.template-credit a {
+	color: var(--plum);
+	font-weight: bold;
+	text-decoration: underline;
+}
+.template-credit a:hover {
+	color: var(--rose);
+}
+
+/* =========================================================
+   NEW CSS — added by M A Sadman Alif, not part of the
+   original template. This section is clearly new styling
+   that did not exist before: the welcome banner, the pun
+   generator widget, and the "today's special" ribbon.
+   ========================================================= */
+
+#welcome-banner {
+	background: linear-gradient(120deg, var(--plum) 0%, var(--rose) 60%, var(--gold) 100%);
+	color: var(--cream);
+	text-align: center;
+	padding: 16px 10px;
+	font-family: 'leckerli_oneregular', cursive;
+	font-size: 22px;
+	letter-spacing: 1px;
+	box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+}
+
+#pun-generator {
+	margin: 30px auto 0;
+	width: 700px;
+	background: var(--cream);
+	border: 3px dashed var(--rose);
+	border-radius: 18px;
+	padding: 26px 30px 30px;
+	text-align: center;
+	box-shadow: 0 6px 18px rgba(74,31,61,0.15);
+}
+#pun-generator h3 {
+	font-family: poller_oneregular;
+	color: var(--plum);
+	font-size: 22px;
+	margin: 0 0 6px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+#pun-generator p.sub {
+	color: var(--rose);
+	font-size: 13px;
+	margin: 0 0 18px;
+}
+#pun-generator input[type="text"] {
+	border: 2px solid var(--plum);
+	background: #fff;
+	color: var(--plum);
+	font-size: 15px;
+	padding: 12px 14px;
+	width: 260px;
+	border-radius: 8px 0 0 8px;
+	outline: none;
+}
+#pun-generator button {
+	border: 2px solid var(--plum);
+	border-left: 0;
+	background: var(--plum);
+	color: var(--cream);
+	font-size: 15px;
+	font-family: "Arial Black", Gadget, sans-serif;
+	text-transform: uppercase;
+	padding: 13px 22px;
+	border-radius: 0 8px 8px 0;
+	cursor: pointer;
+	transition: background 0.25s ease;
+}
+#pun-generator button:hover {
+	background: var(--rose);
+}
+#pun-result {
+	margin-top: 20px;
+	min-height: 30px;
+	font-family: 'leckerli_oneregular', cursive;
+	font-size: 24px;
+	color: var(--plum);
+	opacity: 0;
+	transform: translateY(6px);
+	transition: opacity 0.4s ease, transform 0.4s ease;
+}
+#pun-result.show {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.special-ribbon {
+	width: 960px;
+	margin: 20px auto 0;
+	background: repeating-linear-gradient(45deg, var(--plum), var(--plum) 12px, var(--plum2) 12px, var(--plum2) 24px);
+	color: var(--gold2);
+	text-align: center;
+	padding: 14px 0;
+	font-family: "Arial Black", Gadget, sans-serif;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	font-size: 15px;
+	border-radius: 6px;
+}
+
+/* ===== Mobile hamburger drawn with CSS (no image files needed) ===== */
+#mobile-navigation {
+	display: none;
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<!-- Tress Haus — built by M A Sadman Alif (ID: 25229506) -->
+<!-- Layout structure adapted from the "Mustache Enthusiast" template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tress Haus — Hair &amp; Style Studio</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link rel="stylesheet" type="text/css" href="css/mobile.css" media="screen and (max-width : 568px)">
+	<script type="text/javascript" src="js/mobile.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+</head>
+<body>
+	<div class="template-credit">
+		Made for a class assignment by M A Sadman Alif (ID 25229506) — based on a free template.
+		<a href="https://freewebsitetemplates.com/preview/mustacheenthusiast/index.html" target="_blank" rel="noopener">
+			Compare with the ORIGINAL template here ↗
+		</a>
+	</div>
+
+	<!-- Welcome message: written in by JavaScript, home page only -->
+	<div id="welcome-banner"></div>
+
+	<div id="header">
+		<a href="index.html" class="logo">
+			<img src="images/logo.svg" alt="Tress Haus logo">
+		</a>
+		<button id="mobile-navigation" aria-label="Toggle navigation"><span></span></button>
+		<ul id="navigation">
+			<li class="selected">
+				<a href="index.html">home</a>
+			</li>
+			<li>
+				<a href="about.html">about</a>
+			</li>
+			<li>
+				<a href="gallery.html">gallery</a>
+			</li>
+			<li>
+				<a href="blog.html">blog</a>
+			</li>
+			<li>
+				<a href="contact.html">contact</a>
+			</li>
+		</ul>
+	</div>
+	<div id="body">
+		<div id="featured">
+			<img src="images/hero.svg" alt="Tress Haus hair styling banner">
+			<div>
+				<h2>your hair's happy place</h2>
+				<span>Every cut, color, and curl at Tress Haus is</span>
+				<span>crafted with care — because great hair days</span>
+				<span>shouldn't be rare. Split ends? Never heard of her.</span>
+				<a href="blog-single-post.html" class="more">read more</a>
+			</div>
+		</div>
+
+		<!-- NEW CSS: striped "special" ribbon, not part of the original template -->
+		<div class="special-ribbon">✂ This week's special: free fringe trim with every cut ✂</div>
+
+		<ul>
+			<li>
+				<a href="gallery.html">
+					<img src="images/cat-bob.svg" alt="The Bob hairstyle">
+					<span>the bob-solutely gorgeous</span>
+				</a>
+			</li>
+			<li>
+				<a href="gallery.html">
+					<img src="images/cat-updo.svg" alt="The Updo hairstyle">
+					<span>the up-do or die</span>
+				</a>
+			</li>
+			<li>
+				<a href="gallery.html">
+					<img src="images/cat-pixie.svg" alt="The Pixie hairstyle">
+					<span>the pixie dust</span>
+				</a>
+			</li>
+		</ul>
+
+		<!-- NEW JS FUNCTION: Hair Pun Generator (see js/main.js -> generatePun) -->
+		<div id="pun-generator">
+			<h3>Get Your Personal Hair Pun</h3>
+			<p class="sub">Type your name, hit the button, and we'll spin you a custom hair pun. Try it!</p>
+			<input type="text" id="pun-name-input" placeholder="Your first name" maxlength="20">
+			<button id="pun-generate-btn" type="button">Generate my pun</button>
+			<div id="pun-result"></div>
+		</div>
+	</div>
+	<div id="footer">
+		<div class="footer-inner">
+			<div class="credit">
+				<span class="site-copy">&copy; 2026 Tress Haus. All rights reserved.</span>
+				<span class="student-credit">Site by M A Sadman Alif — ID 25229506</span>
+			</div>
+			<ul>
+				<li>
+					<a href="#" id="twitter" aria-label="Twitter">
+						<img class="base-img" src="images/icon-twitter.svg" alt="">
+						<img class="hover-img" src="images/icon-twitter-hover.svg" alt="">
+					</a>
+				</li>
+				<li>
+					<a href="#" id="facebook" aria-label="Facebook">
+						<img class="base-img" src="images/icon-facebook.svg" alt="">
+						<img class="hover-img" src="images/icon-facebook-hover.svg" alt="">
+					</a>
+				</li>
+				<li>
+					<a href="#" id="googleplus" aria-label="Google Plus">
+						<img class="base-img" src="images/icon-googleplus.svg" alt="">
+						<img class="hover-img" src="images/icon-googleplus-hover.svg" alt="">
+					</a>
+				</li>
+				<li>
+					<a href="#" id="pinterest" aria-label="Pinterest">
+						<img class="base-img" src="images/icon-pinterest.svg" alt="">
+						<img class="hover-img" src="images/icon-pinterest-hover.svg" alt="">
+					</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+</body>
+</html>

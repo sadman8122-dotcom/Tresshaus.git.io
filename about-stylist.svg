@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 295" width="616" height="295"><defs><linearGradient id="aboutGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#e0c07f"/><stop offset="100%" stop-color="#4a1f3d"/>
+    </linearGradient></defs><rect x="0" y="0" width="616" height="295" fill="url(#aboutGrad)"/><circle cx="180" cy="147" r="95" fill="#eeb4ae"/><path d="M100,110 q80,-70 160,0 v40 q-20,60 -80,60 q-60,0 -80,-60 z" fill="#4a1f3d"/>
+    <g stroke="#fdf6f0" fill="none" stroke-width="12.600000000000001" stroke-linecap="round">
+      <circle cx="388.0" cy="208.8" r="25.200000000000003" fill="#fdf6f0" stroke="none"/>
+      <circle cx="472.0" cy="208.8" r="25.200000000000003" fill="#fdf6f0" stroke="none"/>
+      <line x1="388.0" y1="208.8" x2="497.2" y2="74.39999999999999"/>
+      <line x1="472.0" y1="208.8" x2="362.8" y2="74.39999999999999"/>
+    </g>
+    <g>
+    <rect x="448.8" y="210.4" width="102.4" height="12.8" rx="4.800000000000001" fill="#fdf6f0"/>
+    <rect x="452.0" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="461.6" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="471.2" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="480.8" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="490.4" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="500.0" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="509.6" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="519.2" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="528.8" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="538.4" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/><rect x="548.0" y="223.2" width="3.5" height="25.6" fill="#fdf6f0"/>
+    </g></svg>
